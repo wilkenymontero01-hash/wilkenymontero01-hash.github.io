@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://wilkenymontero01-hash.github.io/sitemap.xml
